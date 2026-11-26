@@ -1,2 +1,32 @@
-# The-Silent-Health-Crisis
-The Silent Health Crisis is a bilingual Arabic-English health education app promoting healthier lifestyles. Explore physical activity, nutrition, hydration, sleep, mental health, social connection, and digital wellness through interactive challenges, quizzes, assessments, and progress tracking. No login required.
+# The Silent Health Crisis | الأزمة الصحية الصامتة
+
+A bilingual Arabic/English educational lifestyle-health web app. It is designed as a static website and can be hosted on GitHub Pages.
+
+## Features
+- No login, registration, email, or password.
+- Arabic and English interface with RTL/LTR layout.
+- Separate educational pages for physical activity, nutrition, hydration, sleep, mental well-being, social connection, and healthy technology use.
+- Eight practical guidance points in each educational topic.
+- Daily challenges with points and completion tracking.
+- Interactive health knowledge quiz with explanations.
+- Lifestyle self-reflection assessment (educational, not diagnostic).
+- Weekly-style progress summary.
+- Local device storage using browser localStorage.
+- Export and restore progress using a JSON backup file.
+- Responsive mobile and desktop layout.
+
+## Run locally
+Open `index.html` in a modern browser.
+
+## Publish on GitHub Pages
+1. Create a new GitHub repository.
+2. Upload the contents of this ZIP (not the enclosing folder, if you prefer root deployment).
+3. Open **Settings → Pages**.
+4. Select **Deploy from a branch**, choose `main` and `/ (root)`, then Save.
+5. Open the generated GitHub Pages URL.
+
+## Privacy and limitations
+This app does not create user accounts and does not transmit progress to a server. Progress is stored in the browser on the current device. Clearing browser data may erase it; use Export Backup to save a copy and Restore Backup to recover it. Google Fonts may require an internet connection; system fonts remain as fallback.
+
+## Educational note
+Content is for general health education and is not a substitute for individual medical assessment, diagnosis, or treatment. Recommendations should be adapted to age, ability, pregnancy, chronic conditions, and individual clinical needs.

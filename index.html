@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101d2d">
+  <meta name="description" content="The Silent Health Crisis — تطبيق توعوي ثنائي اللغة لتعزيز العادات الصحية اليومية">
+  <title>الأزمة الصحية الصامتة | The Silent Health Crisis</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <a class="brand" href="#home" aria-label="Home">
+        <span class="brand-mark">✚</span>
+        <span><b data-i18n="brand">الأزمة الصحية الصامتة</b><small>The Silent Health Crisis</small></span>
+      </a>
+      <div class="top-actions">
+        <button class="lang-btn" id="langToggle" type="button">EN</button>
+        <button class="icon-btn" id="backupBtn" type="button" title="Backup">↥</button>
+      </div>
+    </header>
+
+    <div class="layout">
+      <aside class="sidebar">
+        <div class="side-label" data-i18n="menu">القائمة الرئيسية</div>
+        <nav id="navLinks" class="nav-links"></nav>
+        <div class="side-note">
+          <span class="pulse"></span>
+          <span data-i18n="offline">يعمل دون تسجيل دخول</span>
+        </div>
+      </aside>
+
+      <main id="mainContent" class="main-content">
+        <section class="hero" id="homeHero">
+          <div class="hero-copy">
+            <span class="eyebrow" data-i18n="tagline">صحتك تبدأ من عاداتك اليومية</span>
+            <h1 data-i18n="heroTitle">غيّر عاداتك الصغيرة، واحمِ صحتك كل يوم.</h1>
+            <p data-i18n="heroText">دليل تفاعلي يساعدك على فهم تأثير نمط الحياة الحديث، واختيار خطوات بسيطة ومستدامة لصحة أفضل.</p>
+            <div class="hero-actions">
+              <button class="primary-btn" data-go="assessment" data-i18n="startAssessment">ابدأ التقييم الصحي</button>
+              <button class="ghost-btn" data-go="challenges" data-i18n="viewChallenges">استكشف التحديات</button>
+            </div>
+          </div>
+          <div class="hero-visual" aria-hidden="true">
+            <div class="orb orb-one"></div><div class="orb orb-two"></div>
+            <div class="heart-card"><span>♥</span><b>Health</b><small>Everyday matters</small></div>
+            <div class="mini-stat"><strong>8+</strong><small data-i18n="tipsPerTopic">إرشادات لكل موضوع</small></div>
+          </div>
+        </section>
+
+        <section class="stats-grid" id="statsGrid"></section>
+        <section class="section-heading">
+          <div><span class="eyebrow" data-i18n="learn">تعلّم واكتشف</span><h2 data-i18n="topicsTitle">مجالات نمط الحياة الصحي</h2></div>
+          <p data-i18n="topicsSub">اختر موضوعاً لقراءة الإرشادات العملية والمعلومات التوعوية.</p>
+        </section>
+        <section class="topic-grid" id="topicGrid"></section>
+        <section class="bottom-banner">
+          <div><span class="eyebrow" data-i18n="dailyReminder">تذكير اليوم</span><h3 data-i18n="bannerTitle">التغيير المستدام يبدأ بخطوة صغيرة.</h3><p data-i18n="bannerText">اختر عادة واحدة وابدأ بها اليوم، ثم ابنِ عليها تدريجياً.</p></div>
+          <button class="primary-btn" data-go="challenges" data-i18n="chooseChallenge">اختر تحدياً</button>
+        </section>
+        <footer><span>© 2026 The Silent Health Crisis</span><span data-i18n="eduDisclaimer">محتوى توعوي ولا يغني عن استشارة المختصين.</span></footer>
+      </main>
+    </div>
+  </div>
+
+  <input type="file" id="restoreFile" accept="application/json,.json" hidden>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="app.js"></script>
+</body>
+</html>
