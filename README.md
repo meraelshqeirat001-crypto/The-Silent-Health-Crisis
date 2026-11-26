@@ -30,3 +30,12 @@ This app does not create user accounts and does not transmit progress to a serve
 
 ## Educational note
 Content is for general health education and is not a substitute for individual medical assessment, diagnosis, or treatment. Recommendations should be adapted to age, ability, pregnancy, chronic conditions, and individual clinical needs.
+
+## Health profile and hydration reference
+- Health profile categories: Adult, Pregnant, Breastfeeding, Child, and Adolescent.
+- Age and sex selectors are used only where the public reference values differ by age/sex.
+- The hydration screen displays approximate **total water** adequate-intake references (water from foods and all beverages), not a prescription for plain drinking water: adults 2.7 L/day (women) or 3.7 L/day (men); pregnancy 3.0 L/day; breastfeeding 3.8 L/day; children 4–8 years 1.7 L/day; ages 9–13 years 2.1 L/day (girls) or 2.4 L/day (boys); ages 14–18 years 2.3 L/day (girls) or 3.3 L/day (boys).
+- These are population reference values, not individualized medical targets. People with kidney or heart disease, prescribed fluid restrictions, and children under 4 should follow individualized professional advice.
+- Health profile information is stored locally and included in exported JSON backups.
+
+Reference for total-water Adequate Intake values: National Academies of Sciences, Engineering, and Medicine. *Dietary Reference Intakes for Water, Potassium, Sodium, Chloride, and Sulfate* (2005). https://nap.nationalacademies.org/catalog/10925/
